@@ -19,6 +19,7 @@ Photu is based on [Immich](https://github.com/immich-app/immich), CaretCam on [R
 
 #### Find me
 
+- **Website:** [12thpass-engineer.darsan.co.in](https://12thpass-engineer.darsan.co.in), my desk and tools in 3D
 - **YouTube:** [@12thpass-engineer](https://www.youtube.com/@12thpass-engineer) for homelab, server and self-hosting guides
 - **Instagram:** [@12thpass_engineer](https://www.instagram.com/12thpass_engineer/) for short clips
 - **WhatsApp:** [12thPass-Engineer channel](https://whatsapp.com/channel/0029VbCWIHw5Ui2XRRfOIW2v) for updates
